@@ -1,1 +1,1 @@
-# gitfortea-challenge
+# gitforteam-challenge
