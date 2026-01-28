@@ -1,2 +1,2 @@
-def hello():
-    return "hello"
+def login(user):
+    return user is not None
